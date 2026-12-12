@@ -1,0 +1,12 @@
+/server
+/client
+/gtk_client
+/gui_driver
+/test_net
+/test_files
+/received/
+/reuse/server
+/reuse/client
+*.o
+__pycache__/
+
